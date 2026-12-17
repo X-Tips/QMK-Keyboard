@@ -9,9 +9,9 @@
 #define SERIAL_USART_FULL_DUPLEX   // Enable full duplex operation mode.
 
 /* RGBLIGHT configuration */
-#define RGBLIGHT_LED_COUNT 2
-#define RGBLED_MAP { 1, 0 }
-#define RGBLED_SPLIT { 1, 1 }
+#define RGBLIGHT_LED_COUNT 4
+#define RGBLIGHT_LED_MAP { 0, 2, 1, 3 }
+#define RGBLED_SPLIT { 2, 2 }
 #define RGBLIGHT_LAYERS
 #define RGBLIGHT_MAX_LAYERS 9
 #define RGBLIGHT_EFFECT_CHRISTMAS
