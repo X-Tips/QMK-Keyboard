@@ -1,0 +1,126 @@
+{
+  "keyboard_name": "X.Tips P64R2 Keyboard",
+  "manufacturer": "umux.com",
+  "url": "http://www.umux.com",
+  "maintainer": "X.Tips",
+  "usb": {
+    "vid": "0x5262",
+    "pid": "0x4E4B",
+    "device_version": "1.0.1"
+  },
+  "features": {
+    "bootmagic": true,
+    "command": false,
+    "console": false,
+    "extrakey": true,
+    "mousekey": true,
+    "rgblight": false,
+    "rgbmatrix": true,
+    "midi": true,
+    "nkro": true
+  },
+  "dynamic_keymap": {
+    "layer_count": 9
+  },
+  "matrix_pins": {
+    "direct": [
+      ["D9",  "D10", "C11", "C12", "D0",  "D1",  "D2",  "B4" ],
+      ["D8",  "D11", "A14", "A15", "D5",  "C10", "D3",  "B5" ],
+      ["B15", "D12", "D4",  "B3",  "A10", "A9",  "A8",  "D7" ],
+      ["B14", "C5",  "C1",  "F9",  "A6",  "B0",  "D15", "C7" ],
+      ["B13", "E9",  "C2",  "F2",  "C3",  "F1",  "A7",  "B1" ],
+      ["B12", "E10", "F0",  "C13", "E7",  "A4",  "C0",  "B9" ],
+      ["D14", "E11", "A1",  "F10", "B2",  "B10", "A5",  "E1" ],
+      ["B11", "E12", "C4",  "F3",  "A0",  "C14", "E5",  "E3" ]
+    ]
+  },
+  "processor": "STM32F072",
+  "bootloader": "stm32-dfu",
+  "ws2812": {
+    "pin": "D13"
+  },
+  "rgb_matrix": {
+    "driver": "ws2812",
+    "layout": [
+      { "flags": 1, "matrix": [0, 0], "x": 23, "y": 26 },
+      { "flags": 1, "matrix": [0, 1], "x": 62, "y": 26 }
+    ]
+  },
+  "layouts": {
+    "LAYOUT": {
+      "layout": [
+        {"matrix": [0, 0], "x": 0, "y": 0},
+        {"matrix": [0, 1], "x": 1, "y": 0},
+        {"matrix": [0, 2], "x": 2, "y": 0},
+        {"matrix": [0, 3], "x": 3, "y": 0},
+        {"matrix": [0, 4], "x": 4, "y": 0},
+        {"matrix": [0, 5], "x": 5, "y": 0},
+        {"matrix": [0, 6], "x": 6, "y": 0},
+        {"matrix": [0, 7], "x": 7, "y": 0},
+
+        {"matrix": [1, 0], "x": 0, "y": 1},
+        {"matrix": [1, 1], "x": 1, "y": 1},
+        {"matrix": [1, 2], "x": 2, "y": 1},
+        {"matrix": [1, 3], "x": 3, "y": 1},
+        {"matrix": [1, 4], "x": 4, "y": 1},
+        {"matrix": [1, 5], "x": 5, "y": 1},
+        {"matrix": [1, 6], "x": 6, "y": 1},
+        {"matrix": [1, 7], "x": 7, "y": 1},
+
+        {"matrix": [2, 0], "x": 0, "y": 2},
+        {"matrix": [2, 1], "x": 1, "y": 2},
+        {"matrix": [2, 2], "x": 2, "y": 2},
+        {"matrix": [2, 3], "x": 3, "y": 2},
+        {"matrix": [2, 4], "x": 4, "y": 2},
+        {"matrix": [2, 5], "x": 5, "y": 2},
+        {"matrix": [2, 6], "x": 6, "y": 2},
+        {"matrix": [2, 7], "x": 7, "y": 2},
+
+        {"matrix": [3, 0], "x": 0, "y": 3},
+        {"matrix": [3, 1], "x": 1, "y": 3},
+        {"matrix": [3, 2], "x": 2, "y": 3},
+        {"matrix": [3, 3], "x": 3, "y": 3},
+        {"matrix": [3, 4], "x": 4, "y": 3},
+        {"matrix": [3, 5], "x": 5, "y": 3},
+        {"matrix": [3, 6], "x": 6, "y": 3},
+        {"matrix": [3, 7], "x": 7, "y": 3},
+
+        {"matrix": [4, 0], "x": 0, "y": 4},
+        {"matrix": [4, 1], "x": 1, "y": 4},
+        {"matrix": [4, 2], "x": 2, "y": 4},
+        {"matrix": [4, 3], "x": 3, "y": 4},
+        {"matrix": [4, 4], "x": 4, "y": 4},
+        {"matrix": [4, 5], "x": 5, "y": 4},
+        {"matrix": [4, 6], "x": 6, "y": 4},
+        {"matrix": [4, 7], "x": 7, "y": 4},
+
+        {"matrix": [5, 0], "x": 0, "y": 5},
+        {"matrix": [5, 1], "x": 1, "y": 5},
+        {"matrix": [5, 2], "x": 2, "y": 5},
+        {"matrix": [5, 3], "x": 3, "y": 5},
+        {"matrix": [5, 4], "x": 4, "y": 5},
+        {"matrix": [5, 5], "x": 5, "y": 5},
+        {"matrix": [5, 6], "x": 6, "y": 5},
+        {"matrix": [5, 7], "x": 7, "y": 5},
+
+        {"matrix": [6, 0], "x": 0, "y": 6},
+        {"matrix": [6, 1], "x": 1, "y": 6},
+        {"matrix": [6, 2], "x": 2, "y": 6},
+        {"matrix": [6, 3], "x": 3, "y": 6},
+        {"matrix": [6, 4], "x": 4, "y": 6},
+        {"matrix": [6, 5], "x": 5, "y": 6},
+        {"matrix": [6, 6], "x": 6, "y": 6},
+        {"matrix": [6, 7], "x": 7, "y": 6},
+
+        {"matrix": [7, 0], "x": 0, "y": 7},
+        {"matrix": [7, 1], "x": 1, "y": 7},
+        {"matrix": [7, 2], "x": 2, "y": 7},
+        {"matrix": [7, 3], "x": 3, "y": 7},
+        {"matrix": [7, 4], "x": 4, "y": 7},
+        {"matrix": [7, 5], "x": 5, "y": 7},
+        {"matrix": [7, 6], "x": 6, "y": 7},
+        {"matrix": [7, 7], "x": 7, "y": 7}
+      ]
+    }
+  }
+}
